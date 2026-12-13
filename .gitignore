@@ -1,0 +1,7 @@
+# Device-specific output (package lists, reports, your Fire Stick's IP)
+snapshot/
+disabled-by-script.txt
+verify-report.txt
+wifi-report.txt
+tv.conf
+.DS_Store

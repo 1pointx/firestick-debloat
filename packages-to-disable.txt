@@ -1,0 +1,74 @@
+# Fire TV Stick 4K (2nd gen, 2023) - packages to disable (pm disable-user, reversible)
+# Adapted from the CleanYourTV example list for this model:
+# https://github.com/Gathin23/cleanyourtv - Copyright (c) 2026 Gathin, MIT License (see THIRD_PARTY_NOTICES.md)
+# Put a # in front of any line to keep that app.
+# Kept on purpose: home screen, Settings, Appstore, remote/Bluetooth, system updates, Alexa voice
+# search, Prime Video, casting, screensaver, Silk browser, Live tab, and com.amazon.imp (disabling it
+# blacked out the home screen in testing).
+
+# --- Telemetry, metrics, logs, tracking ---
+com.amazon.client.metrics.api
+com.amazon.neo.minerva
+com.amazon.neo.minerva.logcat
+com.amazon.wirelessmetrics.service
+com.amazon.perfcollection
+com.amazon.perfc
+com.amazon.dp.logger
+com.amazon.ceviche
+com.amazon.tv.developer.dataservice
+com.amazon.device.telemetry.emitter
+com.amazon.livedeviceservice
+com.amazon.privacypassservice
+com.amazon.wifilocker
+com.amazon.tv.acr
+com.amazon.ftvspatial
+
+# --- Ads, sponsored content, shopping, promos ---
+com.amazon.kso.blackbird
+com.amazon.sneakpeek
+com.amazon.hybridadidservice
+com.amazon.media.recommendations
+com.amazon.providers.contentsupport
+com.amazon.tv.easyupgrade
+com.amazon.shoptv.client
+com.amazon.shoptv.firetv.client
+com.amazon.hedwig
+com.amazon.systemnotices
+com.amazon.tv.releasenotes
+com.amazon.uxnotification
+com.amazon.tv.earlyaccess
+
+# --- Preloaded Amazon apps and setup leftovers ---
+com.amazon.gamehub
+com.amazon.bueller.music
+com.amazon.bueller.photos
+com.amazon.tahoe
+com.amazon.minitv.android.app
+com.amazon.tmm.tutorial
+com.amazon.storm.lightning.tutorial
+com.amazon.whisperjoin.middleware.v2.np
+com.amazon.tv.ffsprovisioneeclient
+com.amazon.ods.kindleconnect
+com.amazon.tv.ftvambient
+
+# --- Alexa extras (voice search on the remote still works) ---
+com.amazon.tv.alexaalerts
+com.amazon.tv.alexanotifications
+com.amazon.alexa.externalmediaplayer.fireos
+com.amazon.alexamediaplayer.runtime.ftv
+com.amazon.aiondec
+com.amazon.firetv.androidskillconnectioncapability
+com.amazon.spotify.mediabrowserservice
+com.amazon.audiohome
+com.amazon.whad
+com.amazon.whasettings
+com.amazon.aca
+com.amazon.rtcsessioncontroller
+com.amazon.smarthomemapviewapp
+com.amazon.tv.mattercohost
+
+# --- Kept (remove the # to disable these too) ---
+# com.amazon.cloud9                 # Silk browser - kept for a dashboard/kiosk later
+# com.amazon.tv.website_launcher    # opens websites in Silk
+# com.amazon.tv.livetv              # Live tab and guide
+# com.amazon.franktvinput           # live TV input for the Live tab
